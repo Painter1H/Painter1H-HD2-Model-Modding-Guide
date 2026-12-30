@@ -1,0 +1,49 @@
+name: 游戏/工具版本变动反馈 (Game / Toolchain Update)
+description: 反馈游戏更新或插件升级导致的文档失效（哈希、贴图槽位、骨架或导出流程变动）
+title: "[版本变动] "
+labels: ["version-update"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **说明**：本仓库已转为社区维护，作者不会高频跟进游戏更新。如果你已经验证出新方案，欢迎直接提交 Pull Request。
+        > 请勿在 Issue 中上传任何游戏本体文件、提取资产或第三方 Mod 压缩包。
+
+  - type: input
+    id: doc_path
+    attributes:
+      label: 涉及的文档路径
+      description: 填写受影响的文档文件名或章节
+      placeholder: 例如：02-materials-and-shaders/02_native-emissive-materials-ref.md
+    validations:
+      required: true
+
+  - type: input
+    id: env_version
+    attributes:
+      label: 游戏版本与工具链版本
+      description: 填写复现时的游戏版本及插件版本
+      placeholder: 例如：HD2 8.x / Blender 5.2 / HD2SDK AQ 2.6.x
+    validations:
+      required: true
+
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: 验证状态
+      options:
+        - "✅ 实测通过 (Verified In-Game)"
+        - "🔍 拆包实证 (Verified via Disassembly/Unpack)"
+        - "❌ 已确认失效/红线 (Confirmed Broken)"
+        - "❓ 待他人复测 (Needs Verification)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: details
+    attributes:
+      label: 变动说明与替代方案
+      description: 简述失效现象、报错信息或新的可用做法
+      placeholder: 例如：更新后某武器归档哈希变化，或新版本插件不再需要手动勾选某选项...
+    validations:
+      required: true

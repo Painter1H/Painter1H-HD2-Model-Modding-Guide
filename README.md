@@ -7,6 +7,10 @@
 > 本仓库整理自作者在《绝地潜兵 2》多个角色与武器替换项目中的实战经验、标准化流程（SOP）、底层材质/着色器研究与高频排障记录。所有文档均已去除个人环境配置与私有项目信息，可直接作为开源参考手册查阅。  
 >  
 > *This repository compiles practical workflows, character rigging SOPs (Standard & Independent Rig), Stingray material/SM5 shader research, and 1P/3P weapon reload animation retargeting guides from real Helldivers 2 modding projects. The main body is written in Simplified Chinese with clean structure for easy browsing or machine translation.*
+>
+> **维护状态 / Maintenance Status（社区维护 · Community Maintained）**  
+> 作者近期重心已转到其他项目，暂时不再主力跟进《绝地潜兵 2》的 Mod 开发与后续版本实测，本仓库现转为社区维护状态。如果后续游戏或工具链更新导致文中哈希、槽位或流程失效，欢迎直接提 PR 修正或开 Issue 补充，看到后会尽量处理合并。  
+> *The author has shifted focus to other projects and is no longer actively maintaining this handbook for future game patches. PRs and Issues for version updates, corrections, or new findings are welcome.*
 
 ---
 
@@ -77,4 +81,4 @@
 ## 免责与许可 / Notice & License
 
 - 本仓库**仅分享制作方法、格式观察、参数经验与排障思路**，不包含任何游戏本体文件、提取资产、模型、贴图、编译补丁或第三方 Mod 包。详见 [NOTICE.md](NOTICE.md)。
-- 原创文档默认采用 [CC BY-SA 4.0](LICENSE) 协议分享；引用第三方工具与开源社区资料均遵循其原作者许可。欢迎提 Issue / PR 补充新版本实测变动！
+- 原创文档默认采用 [CC BY-SA 4.0](LICENSE) 协议分享；引用第三方工具与开源社区资料均遵循其原作者许可。欢迎提 Issue / PR 补充新版本实测变动。

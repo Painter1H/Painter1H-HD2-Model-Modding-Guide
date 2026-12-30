@@ -1,0 +1,49 @@
+name: 文档勘误 / 经验补充 (Doc Fix / Contribution)
+description: 修正文档中的错漏、失效链接，或补充新的实测经验与避坑记录
+title: "[文档补充] "
+labels: ["documentation"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        > **说明**：本仓库现为社区维护状态，欢迎直接提 PR 修改对应 Markdown 文件。
+        > 请遵守纯文档原则，勿附带任何游戏提取资产、模型、贴图或补丁包。
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: 反馈类型
+      options:
+        - 文档错漏 / 链接修复
+        - 新增实测技巧 / 流程补充
+        - 新增已证伪红线 / 踩坑记录
+    validations:
+      required: true
+
+  - type: input
+    id: doc_path
+    attributes:
+      label: 相关文档或模块
+      placeholder: 例如：01-character-modding/01_normal-route-sop.md
+    validations:
+      required: false
+
+  - type: dropdown
+    id: evidence
+    attributes:
+      label: 证据分级
+      options:
+        - "✅ 实测通过 (Verified In-Game)"
+        - "🔍 拆包实证 (Verified via Disassembly/Unpack)"
+        - "📖 仅见他人代码/社区资料 (Reference Only)"
+        - "❌ 已证伪路线 (Debunked / Do Not Use)"
+    validations:
+      required: true
+
+  - type: textarea
+    id: content
+    attributes:
+      label: 具体内容
+      description: 写清问题所在或要补充的步骤、参数与复现条件
+    validations:
+      required: true
