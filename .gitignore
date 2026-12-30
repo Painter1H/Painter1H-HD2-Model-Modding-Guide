@@ -1,0 +1,43 @@
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Guardrail: Never commit binary game/mod/3D assets
+*.blend
+*.blend1
+*.fbx
+*.pmx
+*.pmd
+*.vrm
+*.obj
+*.glb
+*.gltf
+*.cast
+*.dds
+*.tga
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.zip
+*.7z
+*.rar
+*.patch_*
+*.gpu_resources
+*.stream
+*.rigbin
+*.hd2phys
+*.hd2shared
+*.dl_bin
+*.dxbc
+*.exe
+*.dll
